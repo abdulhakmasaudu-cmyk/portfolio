@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Abdul | Frontend Developer</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<h2 class="logo">Abdul</h2>
+
+<div class="menu">
+
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#testimonials">Testimonials</a>
+<a href="#contact">Contact</a>
+
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-image">
+
+<div class="circle"></div>
+
+<img src="profile.jpg" class="profile">
+
+</div>
+
+<div class="hero-text">
+
+<h1>Abdul</h1>
+
+<h2><span id="typing"></span></h2>
+
+<p>
+I build modern websites for businesses, startups and entrepreneurs.
+</p>
+
+<a href="#contact" class="btn">Hire Me</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<p>
+Hello! I'm Abdul, a passionate frontend web developer.  
+I design and build responsive, modern websites that help businesses grow online.
+</p>
+
+</section>
+
+<!-- SERVICES -->
+
+<section id="services">
+
+<h2>Services</h2>
+
+<div class="services">
+
+<div class="service-card">
+
+<h3>Website Development</h3>
+
+<p>
+Modern websites built using HTML, CSS and JavaScript.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>Responsive Design</h3>
+
+<p>
+Websites that work perfectly on mobile, tablet and desktop.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>Landing Pages</h3>
+
+<p>
+High converting landing pages for marketing and businesses.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<h3>Website Redesign</h3>
+
+<p>
+I improve old websites and transform them into modern designs.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+<h2>My Skills</h2>
+
+<div class="skill">
+<p>HTML</p>
+<div class="bar"><div class="fill html"></div></div>
+</div>
+
+<div class="skill">
+<p>CSS</p>
+<div class="bar"><div class="fill css"></div></div>
+</div>
+
+<div class="skill">
+<p>JavaScript</p>
+<div class="bar"><div class="fill js"></div></div>
+</div>
+
+<div class="skill">
+<p>Web Design</p>
+<div class="bar"><div class="fill design"></div></div>
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2>My Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Portfolio Website</h3>
+<p>My personal developer portfolio.</p>
+</div>
+
+<div class="project">
+<h3>Hospital System</h3>
+<p>Hospital appointment management system.</p>
+</div>
+
+<div class="project">
+<h3>Business Website</h3>
+<p>Website for small businesses.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section id="testimonials">
+
+<h2>Testimonials</h2>
+
+<div class="testimonials">
+
+<div class="testimonial">
+
+<p>
+"Abdul built a beautiful website for my business. Highly recommended!"
+</p>
+
+<h4>- Client</h4>
+
+</div>
+
+<div class="testimonial">
+
+<p>
+"Very professional developer. My website works perfectly."
+</p>
+
+<h4>- Business Owner</h4>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<form action="https://formspree.io/f/mojkjjeb" method="POST">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<textarea name="message" placeholder="Your Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>© 2026 Abdul | Frontend Developer</p>
+
+</footer>
+<script>
+
+const text = "Frontend Web Developer";
+let i = 0;
+
+function typing(){
+if(i < text.length){
+document.getElementById("typing").innerHTML += text.charAt(i);
+i++;
+setTimeout(typing,80);
+}
+}
+
+typing();
+
+</script>
+</body>
+</html>
